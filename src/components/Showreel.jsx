@@ -7,13 +7,13 @@ export default function Showreel() {
   const [isPlaying, setIsPlaying] = useState(false);
 
   return (
-    <section id="showreel" className="py-24 md:py-32 bg-brand-dark text-white relative overflow-hidden">
+    <section id="showreel" className="py-16 md:py-24 bg-brand-dark text-white relative overflow-hidden">
       {/* Subtle grid background to overlay dark theme */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:14px_24px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
         {/* Section Heading */}
-        <div className="mb-16 text-center max-w-2xl mx-auto">
+        <div className="mb-10 md:mb-12 text-center max-w-2xl mx-auto">
           <span className="text-xs font-semibold tracking-[0.25em] text-brand-gold uppercase block mb-3">
             04 / MEDIA DEMONSTRATION
           </span>

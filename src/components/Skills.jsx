@@ -24,10 +24,10 @@ export default function Skills() {
   ];
 
   return (
-    <section id="skills" className="py-24 md:py-32 bg-[#FCFCFC] border-y border-brand-border/60">
+    <section id="skills" className="py-16 md:py-24 bg-[#FCFCFC] border-y border-brand-border/60">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Section Heading */}
-        <div className="mb-16 md:mb-20">
+        <div className="mb-10 md:mb-14">
           <span className="text-xs font-semibold tracking-[0.25em] text-brand-gold uppercase block mb-3">
             03 / PROFESSIONAL CAPABILITIES
           </span>
@@ -45,7 +45,7 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-100px' }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="bg-white border border-brand-border p-8 md:p-10 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 relative group"
+              className="bg-white border border-brand-border p-6 md:p-10 flex flex-col justify-between hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 relative group"
             >
               {/* Gold Top Indicator */}
               <div className="absolute top-0 left-0 w-full h-[3px] bg-transparent group-hover:bg-brand-gold transition-colors duration-300" />

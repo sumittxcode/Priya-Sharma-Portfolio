@@ -25,10 +25,10 @@ export default function WhyHireMe() {
   ];
 
   return (
-    <section className="py-24 md:py-32 bg-white">
+    <section className="py-16 md:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Section Heading */}
-        <div className="mb-20 text-center max-w-2xl mx-auto">
+        <div className="mb-12 md:mb-14 text-center max-w-2xl mx-auto">
           <span className="text-xs font-semibold tracking-[0.25em] text-brand-gold uppercase block mb-3">
             05 / VALUE PROPOSITION
           </span>
@@ -49,7 +49,7 @@ export default function WhyHireMe() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.5, delay: index * 0.05 }}
-              className="p-8 border border-brand-border hover:border-brand-dark hover:shadow-xl transition-all duration-350 bg-white"
+              className="p-6 md:p-8 border border-brand-border hover:border-brand-dark hover:shadow-xl transition-all duration-350 bg-white"
             >
               {/* Luxury Number */}
               <span className="font-serif italic text-3xl text-brand-gold/60 block mb-6">

@@ -7,8 +7,8 @@ export default function Experience() {
       role: 'News Anchor',
       period: '2025 – 2026',
       details: [
-        'Served as the lead news anchor for prime-time evening bulletins, commanding high viewership ratings.',
-        'Delivered real-time breaking news updates with composure and accuracy under high-pressure scenarios.'
+        'Lead anchor for prime-time evening bulletins.',
+        'Delivered real-time breaking news updates composedly.'
       ]
     },
     {
@@ -16,8 +16,8 @@ export default function Experience() {
       role: 'Sub Editor & News Anchor',
       period: '2024 – 2025',
       details: [
-        'Combined editorial judgment and anchoring skills to curate, write, and present daily regional news.',
-        'Sub-edited editorial copy, verified facts, and coordinated with ground reporters for live coverage.'
+        'Curated, wrote, and presented daily regional news bulletins.',
+        'Sub-edited editorial copy and verified facts.'
       ]
     },
     {
@@ -25,9 +25,8 @@ export default function Experience() {
       role: 'News Anchor',
       period: '2022 – 2023',
       details: [
-        'Anchored public-sector news releases, institutional policy updates, and educational broadcasts.',
-        'Drafted engaging show formats and scripts focusing on community development and public services.',
-        'Collaborated with production crews to direct visual layouts and teleprompter cues.'
+        'Anchored institutional policy releases and public updates.',
+        'Collaborated with production crews for studio layouts and scripts.'
       ]
     },
     {
@@ -35,9 +34,8 @@ export default function Experience() {
       role: 'News Voice Artist',
       period: '2021 – 2022',
       details: [
-        'Recorded high-quality voice bulletins, podcasts, and audio narratives for millions of daily active users.',
-        'Maintained peak voice modulation, correct pronunciation, and tone control across diverse news formats.',
-        'Curated audio scripts, ensuring high listener engagement and information retention.'
+        'Recorded daily voice bulletins and audio news segments.',
+        'Scripted and edited regional audio segments.'
       ]
     },
     {
@@ -45,18 +43,17 @@ export default function Experience() {
       role: 'Editorial Intern',
       period: '2020',
       details: [
-        'Assisted senior editors in drafting local news reports, feature articles, and editorial pieces.',
-        'Conducted research, verified source credentials, and gathered field quotes for active assignments.',
-        'Learned print layout guidelines, headline copywriting, and press release processing.'
+        'Assisted in drafting feature reports and local news stories.',
+        'Conducted source verification and background research.'
       ]
     }
   ];
 
   return (
-    <section id="experience" className="py-24 md:py-32 bg-white">
+    <section id="experience" className="py-16 md:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Section Heading */}
-        <div className="mb-20 md:mb-24 flex flex-col md:flex-row md:items-end justify-between">
+        <div className="mb-12 md:mb-16 flex flex-col md:flex-row md:items-end justify-between">
           <div>
             <span className="text-xs font-semibold tracking-[0.25em] text-brand-gold uppercase block mb-3">
               02 / PROFESSIONAL JOURNEY
@@ -65,7 +62,7 @@ export default function Experience() {
               Experience
             </h2>
           </div>
-          <p className="text-brand-muted font-light leading-relaxed max-w-sm mt-4 md:mt-0">
+          <p className="text-sm md:text-base text-brand-muted font-light leading-relaxed max-w-sm mt-4 md:mt-0">
             A chronological timeline of anchoring, journalism, and vocal performance roles in leading media houses.
           </p>
         </div>
